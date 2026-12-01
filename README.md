@@ -155,4 +155,4 @@ Harpreet Singh and GitHub profile jass-T.
 ## Live Demo 
 
 You can access my demo from here
-https://laon-approvel-ldheuvgdlavpyprnetbrfs.streamlit.app/
+https://laon-approvel-e56dum9zmfves8nrkqmmrv.streamlit.app/
